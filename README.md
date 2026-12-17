@@ -1,12 +1,12 @@
 # Airbnb SQL Data Quality & Business Analysis Project
 
-## Project Overview
+## Overview
 
 I started this project to gain hands-on experience with SQL and database testing. I chose an Airbnb dataset to explore how pricing, location, amenities, and host status relate to rental occupancy and revenue.
 
 The project also focuses on checking the quality of the data by identifying duplicate records, missing values, and invalid entries.
 
-## Project Objectives
+## Objectives
 
 - Create and manage a relational database.
 - Validate data accuracy, completeness, and integrity.
@@ -15,8 +15,7 @@ The project also focuses on checking the quality of the data by identifying dupl
 - Identify and document potential data quality defects.
 - Communicate findings through reports and visualizations.
 
-## Tools and Technologies
-
+## Tools Used
 - PostgreSQL
 - pgAdmin 4
 - SQL
