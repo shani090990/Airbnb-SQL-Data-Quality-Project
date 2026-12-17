@@ -31,15 +31,3 @@ The project also focuses on checking the quality of the data by identifying dupl
 - Columns: 21
 - Data type: Synthetic short-term rental data
 
-## Project Status
-
-- [x] Dataset collection
-- [x] Database creation
-- [x] CSV data import
-- [x] Record count verification
-- [x] Exploratory data analysis
-- [x] Data quality testing
-- [x] Test case documentation
-- [x] Defect reporting
-- [x] Business analysis
-- [x] Final report
